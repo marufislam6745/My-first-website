@@ -29,27 +29,31 @@
             <img src="image/mixed-pizza-with-sliced-lemon.png" alt="pizza" width="300px">
         </section>
         <h3>Please fill out from below to Order food</h3>
-        <p>Select your Food</p>
-        <select name="food">
-            <option value="Crispy mixed Pizza">Crispy mixed Pizza</option>
-            <option value="Fride Chicken">Fride Chicken</option>
-            <option value="Fresh Beef Burger">Fresh Beef Burger</option>
-            <option value="Pizza with Sliced">Pizza with Sliced</option>
-        </select>
-        <br><br>
+        <section>
+            <p>Select your Food</p>
+            <select name="food" title="food">
+                <option value="Crispy mixed Pizza">Crispy mixed Pizza</option>
+                <option value="Fried Chicken">Fried Chicken</option>
+                <option value="Fresh Beef Burger">Fresh Beef Burger</option>
+                <option value="Pizza with Sliced">Pizza with Sliced</option>
+            </select>
+        </section>
+
 
         <label for="name">Name:</label>
-        <input type="text"><br>
+        <input type="text" placeholder=" name">
+        <br>
         <label for="number">Phone Number:</label>
-        <input type="number"> <br>
+        <input type="number" placeholder="number"> 
+        <br>
 
         <p>Select Your Payment Option</p>
-        <input type="radio" name="Payment">Bkash
-        <input type="radio" name="Payment">Naged
-        <input type="radio" name="Payment">Rocket <br>
+        <input type="radio" name="Payment" title="Bkash">Bkash
+        <input type="radio" name="Payment" title="Naged">Naged
+        <input type="radio" name="Payment" title="Rocket">Rocket <br>
 
-        <label for="Amount">Amount:</label>
-        <input type="number" name="" id=""> <br>
+        <label for="amount">Amount:</label>
+        <input type="text" placeholder="amount"> <br>
 
         <button>Order now</button>
     </main>
